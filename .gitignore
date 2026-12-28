@@ -1,0 +1,14 @@
+# Never publish these
+.env*
+*.enc
+*.key
+*.pem
+*.sqlite
+*.db
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+# Documents need separate approval
+*.pdf
+*.docx

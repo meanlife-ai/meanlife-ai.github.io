@@ -152,6 +152,7 @@
       <li><h3><a href="#video">Automated Video Production</a></h3><p>Product photos turned into short vertical ads with code.</p><span class="tag live">In use</span></li>
       <li><h3><a href="#studio">Workflow Monitoring</a></h3><p>Shows n8n runs and errors, and suggests a cause with local AI.</p><span class="tag live">In use</span></li>
       <li><h3><a href="#studio">Local AI Agent</a></h3><p>Answers from a knowledge base and refuses sensitive actions.</p><span class="tag tested">Tested</span></li>
+      <li><h3><a href="#tourism">Tourism Connect</a></h3><p>Finds travel agencies whose tours pass near a Moroccan guesthouse.</p><span class="tag dev">Prototype</span></li>
     </ul>
   </div>
 </section>
@@ -214,6 +215,28 @@
         </ul>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="tourism">
+  <div class="wrap">
+    <h2>MEANLIFE AI Tourism Connect</h2>
+    <p class="tags"><span class="tag dev">Business validation</span> <span class="tag tested">Tested</span></p>
+    <p class="intro">A local app for Moroccan guesthouses. It reads published tours, compares them with a house and shows where a travel agency may need another place to stay.</p>
+    <figure>
+      <a class="shot" href="assets/img/tourism-openings.webp" target="_blank" rel="noopener"><img src="assets/img/tourism-openings.webp" width="1440" height="900" loading="lazy" alt="Openings page listing fictional tours that name the same hotel on the same nights"></a>
+      <figcaption class="cap">Real app screen. Every house, agency, town and figure shown is fictional. Select the image to enlarge it.</figcaption>
+    </figure>
+    <h3 style="margin-top:36px">From an app to a business test</h3>
+    <ul class="facts">
+      <li><b>Problem</b> Small houses depend on booking platforms, and have little time to study foreign agencies.</li>
+      <li><b>Method</b> Each match shows its reasons, its source and the facts still missing.</li>
+      <li><b>Control</b> The app prepares letters. It has no function that can send them.</li>
+      <li><b>Honest labels</b> Verified facts, guesses, simulations and real results stay apart.</li>
+      <li><b>Business validation</b> No clients, bookings or revenue yet. Outreach is planned from 4 January 2027. A pilot starts only after a written agreement.</li>
+      <li><b>Built with</b> Python, FastAPI, SQLite and JavaScript, with Claude Code. 86 automated tests passed.</li>
+    </ul>
+    <p class="actions"><a class="btn ghost" href="https://github.com/meanlife-ai/meanlife-tourism-connect" target="_blank" rel="noopener">See the project on GitHub</a></p>
   </div>
 </section>
 

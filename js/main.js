@@ -41,3 +41,12 @@ const bar = document.querySelector('.top');
 new ResizeObserver(() => {
   document.documentElement.style.setProperty('--bar', `${bar.offsetHeight}px`);
 }).observe(bar);
+
+// Full-screen certificate. Without JavaScript the links open the image itself.
+const certView = document.getElementById('certificate-view');
+document.querySelectorAll('[data-certificate]').forEach((link) => link.addEventListener('click', (e) => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey || !certView.showModal) return;
+  e.preventDefault();
+  certView.showModal();
+}));
+certView.querySelector('button').addEventListener('click', () => certView.close());

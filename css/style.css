@@ -142,6 +142,22 @@ tbody th{color:#fff;font-weight:650}
 .certs p{font-size:.95rem}
 .certs a{display:inline-block;margin-top:8px;font-size:.95rem;padding:4px 0}
 .certs img{flex:none;width:112px;height:112px}
+.experience{padding-top:0}
+.role-card{display:grid;grid-template-columns:1fr 2.1fr;gap:48px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:36px 40px}
+.role-card+.role-card{margin-top:20px}
+.role-card header{border-left:2px solid var(--green);padding-left:20px;align-self:start}
+.role-card header p{margin:0}
+.role-card h3{font-size:1.4rem;margin:6px 0 8px}
+.role-card .org{color:#fff;font-weight:650}
+.role-card .facts,.role-card .keys{margin-bottom:0}
+.role-card .keys{margin-top:22px}
+.role-card .keys b{color:#fff}
+.education{padding-top:0}
+.schools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.schools li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px}
+.schools p{margin:0}
+.schools h3{margin:6px 0 10px;color:#fff}
+.schools [lang]{margin-top:10px;font-size:.95rem}
 .volunteering{padding-top:0}
 .volunteer{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:40px}
 .volunteer h2{font-size:clamp(1.5rem,2.5vw,1.95rem)}
@@ -171,7 +187,9 @@ footer p{margin:0}
 
 @media(max-width:940px){
   .hero-in,.split,.wide-right{grid-template-columns:minmax(0,1fr);gap:44px}
-  .volunteer{grid-template-columns:minmax(0,1fr);gap:32px}
+  .volunteer,.role-card,.schools{grid-template-columns:minmax(0,1fr);gap:32px}
+  .schools{gap:16px}
+  .role-card{gap:24px}
   .status,.steps,.skills,.projects,.rules,.services{grid-template-columns:1fr 1fr}
   .certs li:nth-child(n){grid-column:1/-1}
   .js .menu-btn{display:block;background:none;color:#fff;border-color:var(--line);padding:7px 16px}
@@ -194,8 +212,8 @@ footer p{margin:0}
   .case{gap:32px}
   .cover{max-width:250px}
   .flow{padding:24px 20px 18px}
-  .volunteering{padding-top:0}
-  .volunteer{padding:24px 20px}
+  .volunteering,.experience,.education{padding-top:0}
+  .volunteer,.role-card{padding:24px 20px}
   .btn{width:100%;text-align:center}
   .strip{gap:8px}
   thead{position:absolute;left:-999px}
